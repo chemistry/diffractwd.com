@@ -22,7 +22,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start -p 3001",
-    "lint": "next lint",
+    "lint": "eslint .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "test": "vitest run",
@@ -30,7 +30,7 @@
     "test:watch": "vitest",
     "test:e2e": "npx playwright test",
     "test:e2e:ui": "npx playwright test --ui",
-    "verify": "npx tsc --noEmit && next lint && npm run build && vitest run"
+    "verify": "npx tsc --noEmit && eslint . && npm run build && vitest run"
   },
   "dependencies": {
     "@agentage/observability": "^1.6.3",
